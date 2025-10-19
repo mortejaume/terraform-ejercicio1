@@ -22,3 +22,13 @@ Una vez haya funcionado todo, comprobaremos que se hayan creado en AWS como ec2.
 Y la topologia utilizando Lucidchart es esta:
 
 ![TOPOLOGIA](assets/images/Topologia%20ej1.png)
+
+Seguidamente subimos el repositorio a github. Previamente lo crearemos en GitHub.
+![REPO](assets/images/github.png)
+
+Una vez creado el repositorio, lo subiremos a GitHub con los siguientes comandos:
+git remote add origin https://github.com/mortejaume/terraform-ejercicio1.git
+git branch -M main
+git push -u origin main
+
+
